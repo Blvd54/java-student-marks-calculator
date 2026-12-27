@@ -12,7 +12,6 @@ public class CoreJavaPractice {
 
         try {
 
-            // NAME VALIDATION
             String name;
 
             while (true) {
@@ -26,7 +25,7 @@ public class CoreJavaPractice {
                 }
             }
 
-            // MARKS VALIDATION
+        
             int marks;
 
             while (true) {
@@ -46,7 +45,6 @@ public class CoreJavaPractice {
                 }
             }
 
-            // SUBJECT VALIDATION
             int module;
 
             while (true) {
@@ -66,7 +64,6 @@ public class CoreJavaPractice {
                 }
             }
 
-            // CALCULATE AVERAGE
             double results = (double) marks / module;
 
             System.out.println("\n----- STUDENT RESULTS -----");
